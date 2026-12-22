@@ -175,7 +175,7 @@ fio's GitHub releases carry only Windows installers, so the build clones the `fi
 
 ## Updates
 
-The project checks the tags of [axboe/fio](https://github.com/axboe/fio) every 15 minutes and follows the 3.x series. A release is picked up once its tag is 24 hours old. The new version and the commit of its tag are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the tags of [axboe/fio](https://github.com/axboe/fio) several times a day and follows the 3.x series. A release is picked up once its tag is 24 hours old. The new version and the commit of its tag are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes and at least every 7 days, so distro security fixes reach the current tags.
 
